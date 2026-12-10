@@ -1,8 +1,6 @@
-- 👋 Hi, I’m @spedfire1231
-- 👀 I’m interested in BOTs
-- 🌱 I’m currently learning Java Script
-- 💞️ I’m looking to collaborate on team
-- 📫 How to reach me ...
+- 👋 Hi, I'm Alex
+- 👀 I’m game and web dev
+- 🌱 Nice to meet you
 
 <!---
 spedfire1231/spedfire1231 is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
